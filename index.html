@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#f2ece1" />
+  <title>@xx.kx_</title>
+  <meta name="description" content="일상 기록 & 직접 써본 추천템 🍂" />
+  <meta property="og:title" content="@xx.kx_" />
+  <meta property="og:description" content="일상 기록 & 직접 써본 추천템 🍂" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://xx-kx.github.io/cover.jpg" />
+  <style>
+    :root {
+      --bg: #f2ece1;
+      --card-bg: #ffffff;
+      --ink: #1c2024;
+      --muted: #575248;
+      --border-color: #1c2024;
+      --shadow-color: #1c2024;
+    }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      min-height: 100dvh;
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", sans-serif;
+      color: var(--ink);
+      background-color: var(--bg);
+      -webkit-font-smoothing: antialiased;
+      line-height: 1.5;
+    }
+    .page {
+      width: 100%;
+      max-width: 440px;
+      margin: 0 auto;
+      min-height: 100dvh;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+    }
+    .banner-container {
+      width: 100%;
+      height: 160px;
+      overflow: hidden;
+      position: relative;
+    }
+    .banner-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .content {
+      padding: 0 18px 48px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-top: -46px;
+      position: relative;
+      z-index: 2;
+    }
+    .profile-img-wrap {
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      background: #fff;
+      padding: 3px;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.12);
+      margin-bottom: 14px;
+    }
+    .profile-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
+    }
+    .handle {
+      margin: 0 0 6px;
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      text-align: center;
+    }
+    .bio {
+      margin: 0 0 14px;
+      font-size: 13.5px;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.45;
+    }
+    .business-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 7px 18px;
+      background: #ffffff;
+      border: 1px solid rgba(28, 32, 36, 0.2);
+      border-radius: 20px;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--ink);
+      text-decoration: none;
+      margin-bottom: 24px;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .cards {
+      width: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+    /* Inpock retro hard-shadow signature card */
+    .item-card {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 12px;
+      background: var(--card-bg);
+      border: 1px solid var(--border-color);
+      box-shadow: 3px 4px 0px 1px var(--shadow-color);
+      text-decoration: none;
+      color: inherit;
+      transition: transform 0.1s ease, box-shadow 0.1s ease;
+      -webkit-tap-highlight-color: transparent;
+    }
+    .item-card:hover {
+      transform: translate(-1px, -1px);
+      box-shadow: 4px 5px 0px 1px var(--shadow-color);
+    }
+    .item-card:active {
+      transform: translate(2px, 2px);
+      box-shadow: 1px 2px 0px 1px var(--shadow-color);
+    }
+    .item-thumb {
+      width: 68px;
+      height: 68px;
+      object-fit: cover;
+      flex-shrink: 0;
+      border: 1px solid rgba(0,0,0,0.08);
+      display: block;
+    }
+    .item-title {
+      font-size: 14px;
+      font-weight: 700;
+      line-height: 1.4;
+      color: var(--ink);
+      letter-spacing: -0.01em;
+      flex: 1;
+    }
+    .foot {
+      margin-top: 36px;
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+  <div class="banner-container">
+    <img class="banner-img" src="cover.jpg" alt="배너 커버" />
+  </div>
+
+  <main class="content">
+    <div class="profile-img-wrap">
+      <img class="profile-img" src="profile.jpg" alt="@xx.kx_ 프로필" />
+    </div>
+
+    <h1 class="handle">@xx.kx_</h1>
+    <p class="bio">
+      일상 기록 &amp; 직접 써본 추천템 🍂<br>
+      <span style="font-size:12px; color:#787265;">(쿠팡 파트너스 활동으로 수수료를 제공받습니다)</span>
+    </p>
+
+    <a class="business-btn" href="https://www.instagram.com/xx.kx_/" target="_blank" rel="noopener noreferrer">
+      <span>✉️</span> 인스타그램 DM 문의
+    </a>
+
+    <div class="cards">
+      <a class="item-card" href="https://link.coupang.com/a/jp3PG4XcvQ" target="_blank" rel="noopener noreferrer sponsored">
+        <img class="item-thumb" src="item-1.jpg" alt="신지모루 25W Qi2.2 쿨링 3in1 맥세이프 무선충전기" />
+        <span class="item-title">신지모루 25W Qi2.2 쿨링 3in1 맥세이프 무선충전기</span>
+      </a>
+
+      <a class="item-card" href="https://link.coupang.com/a/ji3eVLtzrM" target="_blank" rel="noopener noreferrer sponsored">
+        <img class="item-thumb" src="item-2.jpg" alt="겨울 산책 필수템 · 손난로 보조배터리 5000mAh" />
+        <span class="item-title">겨울 산책 필수템 · 손난로 보조배터리 5000mAh</span>
+      </a>
+    </div>
+
+    <footer class="foot">
+      @xx.kx_ · 일상과 추천템
+    </footer>
+  </main>
+</div>
+</body>
+</html>
