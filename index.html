@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="dark light" />
-  <meta name="theme-color" content="#0B0D12" />
+  <meta name="theme-color" content="#07090E" />
   <title>@xx.kx_ · AI·테크 신상 &amp; 실속템 큐레이션</title>
   <meta name="description" content="일상 기록 & 직접 써본 추천템 🍂 AI·테크 신상과 1~2만 원대 실속템만 골라 담았습니다." />
   <meta property="og:title" content="@xx.kx_ · AI·테크 신상 &amp; 실속템 큐레이션" />
@@ -23,26 +23,30 @@
     /* ── 토큰 ────────────────────────────────────────────── */
     :root {
       color-scheme: dark;
-      --bg: #0B0D12;
-      --bg-glow-1: rgba(56, 189, 214, .16);
-      --bg-glow-2: rgba(255, 160, 64, .10);
-      --ink: #EEF2F9;
+      --bg: #07090E;
+      --bg-glow-1: rgba(86, 232, 245, .15);
+      --bg-glow-2: rgba(255, 179, 92, .09);
+      --ink: #F1F5FB;
       --ink-2: #BCC6D6;
-      --muted: #7F8A9C;
+      --muted: #8591A5;
       --line: rgba(255, 255, 255, .085);
       --line-2: rgba(255, 255, 255, .18);
-      --glass: linear-gradient(180deg, rgba(255, 255, 255, .055) 0%, rgba(255, 255, 255, .018) 100%);
+      --glass: linear-gradient(180deg, rgba(255, 255, 255, .058) 0%, rgba(255, 255, 255, .018) 100%);
       --glass-2: linear-gradient(180deg, rgba(255, 255, 255, .10) 0%, rgba(255, 255, 255, .03) 100%);
-      --cyan: #4FE3F2;
-      --cyan-ink: #0A1015;
-      --cyan-dim: rgba(79, 227, 242, .13);
+      --cyan: #56E8F5;
+      --mint: #7CF2CF;
+      --cyan-ink: #051116;
+      --cyan-dim: rgba(86, 232, 245, .13);
       --amber: #FFB35C;
       --amber-dim: rgba(255, 179, 92, .13);
+      --ig: #FF7AA8;
+      --th: #EEF3FB;
       --plate: #F2F4F8;
-      --plate-tone: #EFEAE1;
-      --plate-line: rgba(255, 255, 255, .12);
-      --radius: 22px;
-      --radius-sm: 14px;
+      --plate-tone: #F3EEE5;
+      --plate-ring: rgba(255, 255, 255, .16);
+      --plate-ring-soft: rgba(255, 255, 255, .04);
+      --radius: 24px;
+      --radius-sm: 16px;
       --shadow: 0 34px 80px -46px rgba(0, 0, 0, .95);
       --shadow-hover: 0 44px 90px -44px rgba(0, 0, 0, 1);
       --font: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Malgun Gothic", sans-serif;
@@ -62,13 +66,17 @@
       --glass: linear-gradient(180deg, rgba(255, 255, 255, .95) 0%, rgba(255, 255, 255, .78) 100%);
       --glass-2: #ffffff;
       --cyan: #0A8FA3;
+      --mint: #0E9C88;
       --cyan-ink: #ffffff;
       --cyan-dim: rgba(10, 143, 163, .10);
       --amber: #B4610A;
       --amber-dim: rgba(180, 97, 10, .10);
+      --ig: #D6246E;
+      --th: #0A0D14;
       --plate: #ffffff;
       --plate-tone: #F6F1E9;
-      --plate-line: rgba(10, 13, 20, .10);
+      --plate-ring: rgba(10, 13, 20, .12);
+      --plate-ring-soft: rgba(10, 13, 20, .04);
       --shadow: 0 26px 60px -40px rgba(10, 13, 20, .40);
       --shadow-hover: 0 34px 70px -38px rgba(10, 13, 20, .48);
     }
@@ -133,15 +141,12 @@
       border-bottom: 1px solid var(--line);
     }
     .topbar-inner { display: flex; align-items: center; justify-content: space-between; height: 66px; gap: 16px; }
-    .brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+    .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
     .brand-mark {
-      width: 30px; height: 30px; border-radius: 9px; flex: none;
-      display: grid; place-items: center;
-      font-family: var(--mono); font-size: 13px; font-weight: 700; letter-spacing: -0.04em;
-      color: var(--cyan-ink);
-      background: linear-gradient(140deg, var(--cyan), var(--amber));
-      box-shadow: 0 6px 18px -6px var(--cyan);
+      width: 32px; height: 32px; border-radius: 11px; flex: none; display: block;
+      box-shadow: 0 10px 22px -12px rgba(86, 232, 245, .8);
     }
+    .brand-mark svg { width: 100%; height: 100%; display: block; }
     .brand-name { font-weight: 800; font-size: 16px; letter-spacing: -0.02em; white-space: nowrap; }
     .brand-tag {
       font-family: var(--mono); font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase;
@@ -219,7 +224,7 @@
       padding: 10px 14px; border: 1px solid var(--line); border-radius: var(--radius-sm);
       background: var(--glass);
     }
-    .stat b { font-family: var(--mono); font-size: 18px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; }
+    .stat b { font-family: var(--mono); font-size: 19px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; font-variant-numeric: tabular-nums; }
     .stat span { font-family: var(--mono); font-size: 10px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
     .btn {
@@ -231,7 +236,7 @@
     }
     .btn svg { width: 16px; height: 16px; flex: none; }
     .btn-primary {
-      background: linear-gradient(140deg, var(--cyan), color-mix(in srgb, var(--cyan) 55%, var(--amber)));
+      background: linear-gradient(140deg, var(--cyan), color-mix(in srgb, var(--cyan) 48%, var(--mint)));
       color: var(--cyan-ink);
       box-shadow: 0 16px 34px -18px var(--cyan);
     }
@@ -246,7 +251,7 @@
 
     /* 프로필 카드 */
     .profile-card {
-      position: relative; padding: 22px 22px 18px; border-radius: 26px;
+      position: relative; padding: 22px 22px 18px; border-radius: 28px;
       border: 1px solid var(--line); background: var(--glass);
       backdrop-filter: blur(20px) saturate(140%); -webkit-backdrop-filter: blur(20px) saturate(140%);
       box-shadow: var(--shadow); overflow: hidden;
@@ -256,31 +261,49 @@
       background: linear-gradient(90deg, transparent, var(--line-2) 22%, var(--cyan) 50%, var(--line-2) 78%, transparent);
     }
     .profile-card::after {
-      content: ""; position: absolute; right: -60px; top: -70px; width: 200px; height: 200px;
+      content: ""; position: absolute; right: -60px; top: -70px; width: 220px; height: 220px;
       background: radial-gradient(closest-side, var(--cyan-dim), transparent 70%); pointer-events: none;
     }
-    .avatar-row { display: flex; align-items: center; gap: 14px; }
+    .avatar-row { display: flex; align-items: center; gap: 14px; position: relative; z-index: 1; }
     .avatar {
-      position: relative; width: 64px; height: 64px; flex: none; border-radius: 50%;
-      padding: 2px; background: conic-gradient(from 210deg, var(--cyan), var(--amber), var(--cyan));
-      box-shadow: 0 12px 28px -14px var(--cyan);
+      position: relative; width: 66px; height: 66px; flex: none; border-radius: 50%;
+      padding: 2.5px;
+      background: conic-gradient(from 200deg, var(--mint), var(--cyan) 42%, #2E8FBA 68%, var(--amber) 100%);
+      box-shadow: 0 14px 30px -14px rgba(86, 232, 245, .75), 0 0 0 1px rgba(255, 255, 255, .06);
     }
-    .avatar img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; background: #000; }
-    .avatar::after { content: ""; position: absolute; right: 1px; bottom: 3px; width: 11px; height: 11px; border-radius: 50%; background: var(--cyan); border: 2px solid var(--bg); box-shadow: 0 0 10px var(--cyan); }
+    .avatar .monogram { width: 100%; height: 100%; border-radius: 50%; display: block; background: #0A0D13; }
     .who { min-width: 0; }
-    .who h2 { margin: 0; font-size: 19px; font-weight: 800; letter-spacing: -0.03em; }
+    .who h2 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.03em; }
     .who .role { margin: 2px 0 0; font-family: var(--mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
-    .bio { margin: 16px 0 6px; font-size: 14px; line-height: 1.62; color: var(--ink-2); }
-    .disclosure { margin: 0 0 18px; font-size: 11.5px; line-height: 1.5; color: var(--muted); }
-    .ig-btn {
-      display: flex; align-items: center; justify-content: space-between; gap: 10px;
-      padding: 13px 16px; border-radius: 14px; border: 1px solid var(--line-2);
-      background: var(--glass-2); font-size: 14px; font-weight: 700;
-      transition: border-color .25s, transform .25s var(--ease), box-shadow .25s;
+    .bio { margin: 16px 0 6px; font-size: 14px; line-height: 1.62; color: var(--ink-2); position: relative; z-index: 1; }
+    .disclosure { margin: 0 0 16px; font-size: 11.5px; line-height: 1.5; color: var(--muted); position: relative; z-index: 1; }
+    .link-list { display: flex; flex-direction: column; gap: 8px; position: relative; z-index: 1; }
+    .link-btn {
+      display: flex; align-items: center; gap: 12px;
+      padding: 10px 13px; border-radius: 16px; border: 1px solid var(--line-2);
+      background: var(--glass-2);
+      transition: border-color .25s, transform .25s var(--ease), box-shadow .25s, background .25s;
     }
-    .ig-btn:hover { border-color: var(--cyan); transform: translateY(-2px); box-shadow: 0 18px 34px -22px var(--cyan); }
-    .ig-btn .arrow { transition: transform .25s var(--ease); }
-    .ig-btn:hover .arrow { transform: translate(2px, -2px); }
+    .link-btn:hover { border-color: var(--cyan); transform: translateY(-2px); box-shadow: 0 18px 34px -22px var(--cyan); }
+    .link-ico {
+      width: 34px; height: 34px; flex: none; border-radius: 10px; display: grid; place-items: center;
+      border: 1px solid var(--line-2); background: color-mix(in srgb, var(--ink) 5%, transparent);
+    }
+    .link-ico svg { width: 17px; height: 17px; display: block; }
+    .link-ico.ico-ig { color: var(--ig); }
+    .link-ico.ico-th { color: var(--th); }
+    .link-ico.ico-shop { color: #F6C617; border-color: rgba(246, 198, 23, .42); background: rgba(246, 198, 23, .10); }
+    html[data-theme="light"] .link-ico.ico-shop { color: #A57A00; }
+    .link-txt { min-width: 0; display: flex; flex-direction: column; line-height: 1.28; }
+    .link-txt strong { font-size: 13.5px; font-weight: 700; letter-spacing: -0.015em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .link-txt small { font-family: var(--mono); font-size: 10px; letter-spacing: .08em; color: var(--muted); margin-top: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .link-btn .arrow { margin-left: auto; flex: none; color: var(--muted); transition: transform .25s var(--ease), color .25s; }
+    .link-btn:hover .arrow { transform: translate(2px, -2px); color: var(--cyan); }
+    .link-btn.link-shop {
+      border-color: rgba(246, 198, 23, .45);
+      background: linear-gradient(120deg, rgba(246, 198, 23, .13) 0%, var(--glass-2) 58%);
+    }
+    html[data-theme="light"] .link-btn.link-shop { background: linear-gradient(120deg, rgba(246, 198, 23, .22) 0%, #fff 60%); }
     .card-foot { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 16px; font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
 
     /* ── 검색·필터 ───────────────────────────────────────── */
@@ -297,7 +320,7 @@
     }
     .controls {
       display: flex; align-items: center; gap: 12px; flex-wrap: wrap;
-      padding: 10px; border: 1px solid var(--line); border-radius: 18px;
+      padding: 10px; border: 1px solid var(--line); border-radius: 20px;
       background: var(--glass); box-shadow: 0 18px 40px -34px rgba(0,0,0,.9);
     }
     .search { position: relative; flex: 1 1 240px; min-width: 0; display: flex; align-items: center; }
@@ -327,17 +350,24 @@
     .chips { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; flex: 0 1 auto; padding: 2px; max-width: 100%; }
     .chips::-webkit-scrollbar { display: none; }
     .chip {
-      flex: none; height: 38px; padding: 0 14px; border-radius: 999px; cursor: pointer;
+      flex: none; display: inline-flex; align-items: center; gap: 7px;
+      height: 38px; padding: 0 12px 0 14px; border-radius: 999px; cursor: pointer;
       border: 1px solid var(--line); background: transparent; color: var(--ink-2);
       font-size: 13px; font-weight: 600; white-space: nowrap;
       transition: color .2s, border-color .2s, background .2s, transform .2s var(--ease);
     }
+    .chip-n {
+      font-family: var(--mono); font-size: 10px; font-weight: 500; letter-spacing: .02em;
+      padding: 2px 5px; border-radius: 6px; color: var(--muted);
+      background: color-mix(in srgb, var(--ink) 6%, transparent); font-variant-numeric: tabular-nums;
+    }
     .chip:hover { color: var(--ink); border-color: var(--line-2); transform: translateY(-1px); }
     .chip[aria-pressed="true"] {
       color: var(--cyan-ink); border-color: transparent;
-      background: linear-gradient(140deg, var(--cyan), color-mix(in srgb, var(--cyan) 60%, var(--amber)));
+      background: linear-gradient(140deg, var(--cyan), color-mix(in srgb, var(--cyan) 58%, var(--mint)));
       box-shadow: 0 10px 24px -14px var(--cyan);
     }
+    .chip[aria-pressed="true"] .chip-n { color: var(--cyan-ink); background: rgba(0, 0, 0, .16); }
     .sort { position: relative; flex: none; }
     .sort select {
       appearance: none; height: 38px; padding: 0 32px 0 12px; border-radius: 999px;
@@ -369,14 +399,22 @@
     .items { position: relative; z-index: 2; padding: 18px 0 40px; }
     #items, #criteria, #top { scroll-margin-top: 190px; }
     @media (max-width: 760px) { #items, #criteria, #top { scroll-margin-top: 168px; } }
-    .bento { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 16px; align-items: stretch; }
+    .bento { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; align-items: stretch; }
 
     .card {
-      position: relative; display: flex; flex-direction: column; gap: 14px;
+      position: relative; display: flex; flex-direction: column; gap: 15px;
       grid-column: span 2; padding: 16px; border-radius: var(--radius);
-      border: 1px solid var(--line); background: var(--glass);
+      border: 1px solid var(--line);
+      background:
+        radial-gradient(120% 80% at 50% 0%, rgba(255, 255, 255, .05) 0%, transparent 60%),
+        var(--glass);
       box-shadow: var(--shadow); overflow: hidden;
       transition: transform .35s var(--ease), border-color .35s, box-shadow .35s, background .35s;
+    }
+    html[data-theme="light"] .card {
+      background:
+        radial-gradient(120% 80% at 50% 0%, rgba(255, 255, 255, .9) 0%, transparent 60%),
+        var(--glass);
     }
     .card::before {
       content: ""; position: absolute; inset: 0 0 auto; height: 1px;
@@ -384,7 +422,7 @@
       transition: background .35s;
     }
     .card::after {
-      content: ""; position: absolute; left: 50%; top: -30%; width: 220px; height: 220px;
+      content: ""; position: absolute; left: 50%; top: -30%; width: 260px; height: 260px;
       transform: translateX(-50%); pointer-events: none; opacity: 0;
       background: radial-gradient(closest-side, var(--cyan-dim), transparent 72%);
       transition: opacity .4s var(--ease);
@@ -392,73 +430,127 @@
     .card:hover { transform: translateY(-5px); border-color: var(--line-2); box-shadow: var(--shadow-hover); }
     .card:hover::after { opacity: 1; }
     .card:hover::before { background: linear-gradient(90deg, transparent, var(--cyan) 50%, transparent); }
-    .card.feature { grid-column: span 4; display: grid; grid-template-columns: minmax(220px, 296px) minmax(0, 1fr); gap: 24px; padding: 18px; align-items: stretch; }
+    .card.feature { grid-column: span 4; display: grid; grid-template-columns: minmax(230px, 318px) minmax(0, 1fr); gap: 24px; padding: 18px; align-items: stretch; }
 
+    /* 미디어 프레임: 밝은 크림/어두운 배경 모두 같은 유리 베젤·보더·글로우로 통일 */
     .plate {
-      position: relative; border-radius: var(--radius-sm); overflow: hidden;
-      background: var(--plate-tone); border: 1px solid var(--plate-line);
-      isolation: isolate;
+      position: relative; border-radius: 18px; overflow: hidden; isolation: isolate;
+      background: radial-gradient(120% 95% at 50% 18%, #FDFBF7 0%, var(--plate-tone) 56%, #E4DCCE 100%);
+      border: 1px solid var(--plate-ring);
+      box-shadow:
+        0 0 0 4px var(--plate-ring-soft),
+        0 20px 44px -30px rgba(0, 0, 0, .9),
+        0 0 40px -20px var(--cyan);
+      transition: box-shadow .35s var(--ease);
+    }
+    .plate::before {
+      content: ""; position: absolute; inset: 0; z-index: 3; border-radius: inherit; pointer-events: none;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .22), inset 0 1px 0 rgba(255, 255, 255, .45), inset 0 -34px 44px -34px rgba(0, 0, 0, .28);
+      background: linear-gradient(180deg, rgba(255, 255, 255, .12) 0%, transparent 16%, transparent 82%, rgba(0, 0, 0, .12) 100%);
     }
     .plate-fg {
       position: relative; z-index: 1; width: 100%; height: 100%; object-fit: contain;
       padding: 7%; mix-blend-mode: multiply;
       transition: transform .6s var(--ease);
     }
-    .plate.cover { background: #0D1015; }
-    .plate.cover .plate-fg { object-fit: cover; padding: 0; mix-blend-mode: normal; }
+    .plate.cover { background: radial-gradient(120% 100% at 62% 22%, #3C3129 0%, #1D1714 52%, #0C0B0D 100%); }
+    .plate.cover::before { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .14), inset 0 -40px 50px -36px rgba(0, 0, 0, .65); background: linear-gradient(180deg, rgba(255, 255, 255, .08) 0%, transparent 18%, transparent 84%, rgba(0, 0, 0, .26) 100%); }
+    .plate.cover .plate-fg { object-fit: cover; padding: 0; mix-blend-mode: normal; filter: saturate(1.04) contrast(1.02); }
     .card:hover .plate-fg { transform: scale(1.04); }
+    .card:hover .plate { box-shadow: 0 0 0 4px var(--plate-ring-soft), 0 24px 48px -28px rgba(0, 0, 0, .95), 0 0 54px -16px rgba(86, 232, 245, .5); }
     .card:not(.feature) .plate { aspect-ratio: 4 / 3; }
     .card.feature .plate { height: 100%; min-height: 380px; aspect-ratio: auto; align-self: stretch; }
     .plate-cap {
-      position: absolute; left: 12px; bottom: 10px; z-index: 2;
-      font-family: var(--mono); font-size: 9.5px; letter-spacing: .16em; text-transform: uppercase;
-      color: #6B6357; opacity: .85;
+      position: absolute; left: 12px; bottom: 12px; z-index: 2;
+      font-family: var(--mono); font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase;
+      color: rgba(255, 255, 255, .84); background: rgba(8, 11, 16, .64);
+      border: 1px solid rgba(255, 255, 255, .14); border-radius: 7px; padding: 4px 8px;
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
     }
     .plate-badge {
-      position: absolute; left: 10px; top: 10px; display: flex; gap: 6px; z-index: 2;
+      position: absolute; left: 12px; top: 12px; display: flex; gap: 6px; z-index: 2;
     }
+    .plate-badge .pill {
+      background: rgba(8, 11, 16, .68); border-color: rgba(255, 255, 255, .16); color: #F2F6FC;
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      box-shadow: 0 6px 16px -10px rgba(0, 0, 0, .8);
+    }
+    .plate-badge .pill-new { color: #FFC98C; border-color: rgba(255, 179, 92, .55); background: rgba(38, 24, 8, .72); }
+    .plate-badge .pill-cat { color: #9BF1FA; border-color: rgba(86, 232, 245, .45); background: rgba(6, 24, 30, .72); }
 
-    .card-body { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+    .card-body { display: flex; flex-direction: column; gap: 12px; min-width: 0; position: relative; z-index: 1; flex: 1 1 auto; }
     .card.feature .card-body > :first-child { margin-top: auto; }
-    .card.feature .card-body { gap: 14px; }
+    .card.feature .card-body { gap: 13px; }
     .tags { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
     .pill {
       display: inline-flex; align-items: center; height: 24px; padding: 0 9px; border-radius: 8px;
       border: 1px solid var(--line-2); background: color-mix(in srgb, var(--ink) 5%, transparent);
       font-family: var(--mono); font-size: 10px; letter-spacing: .1em; text-transform: uppercase;
-      color: var(--ink-2);
+      color: var(--ink-2); white-space: nowrap;
     }
     .pill-new { color: var(--amber); border-color: color-mix(in srgb, var(--amber) 45%, transparent); background: var(--amber-dim); }
     .pill-cat { color: var(--cyan); border-color: color-mix(in srgb, var(--cyan) 40%, transparent); background: var(--cyan-dim); }
-    .card-title { margin: 0; font-size: 16.5px; font-weight: 700; line-height: 1.42; letter-spacing: -0.025em; }
-    .card.feature .card-title { font-size: 23px; line-height: 1.34; letter-spacing: -0.035em; }
+    /* 첫 태그(No.08 · No.06 · No.04)는 인덱스 배지로 강조 */
+    .tags .pill:first-child {
+      height: 26px; padding: 0 10px; font-size: 11px; font-weight: 700; letter-spacing: .06em;
+      color: var(--ink); border-color: color-mix(in srgb, var(--cyan) 42%, transparent);
+      background: linear-gradient(140deg, color-mix(in srgb, var(--cyan) 18%, transparent), color-mix(in srgb, var(--amber) 10%, transparent));
+    }
+    .card-title { margin: 0; font-size: 17px; font-weight: 700; line-height: 1.44; letter-spacing: -0.028em; color: var(--ink); }
+    .card.feature .card-title { font-size: 24px; line-height: 1.32; letter-spacing: -0.038em; }
     .specs { display: flex; flex-wrap: wrap; gap: 6px; margin: 0; padding: 0; list-style: none; }
     .specs li {
-      padding: 4px 9px; border-radius: 7px; border: 1px dashed var(--line-2);
-      font-family: var(--mono); font-size: 10.5px; letter-spacing: .04em; color: var(--ink-2);
-      background: color-mix(in srgb, var(--ink) 3%, transparent);
+      padding: 4px 9px; border-radius: 8px; border: 1px solid var(--line);
+      font-family: var(--mono); font-size: 10.5px; letter-spacing: .03em; color: var(--ink-2);
+      background: color-mix(in srgb, var(--ink) 4%, transparent);
     }
-    .price { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 8px; margin: 0; font-family: var(--mono); font-size: 18px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink); }
-    .price small { font-family: var(--font); font-size: 11px; font-weight: 500; letter-spacing: 0; color: var(--muted); }
-    .card.feature .price { font-size: 24px; }
-    .note { margin: 0; font-size: 13px; line-height: 1.62; color: var(--ink-2); display: flex; gap: 8px; }
-    .note .k {
-      flex: none; width: 3px; margin-top: 5px; border-radius: 2px; align-self: stretch;
+    .specs li.key {
+      color: var(--cyan); border-color: color-mix(in srgb, var(--cyan) 36%, transparent);
+      background: var(--cyan-dim); font-weight: 500;
     }
-    .note-plus .k { background: var(--cyan); }
+    .price {
+      display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px; margin: 0;
+      padding-bottom: 12px; border-bottom: 1px solid var(--line);
+      font-family: var(--mono); font-size: 21px; font-weight: 800; letter-spacing: -0.03em;
+      color: var(--ink); font-variant-numeric: tabular-nums;
+    }
+    .price small {
+      font-family: var(--font); font-size: 10.5px; font-weight: 500; letter-spacing: 0; color: var(--muted);
+      padding: 3px 7px; border-radius: 6px; border: 1px solid var(--line);
+      background: color-mix(in srgb, var(--ink) 4%, transparent);
+    }
+    .card.feature .price { font-size: 27px; }
+    .note {
+      margin: 0; font-size: 13px; line-height: 1.62; color: var(--ink-2);
+      display: flex; gap: 10px; padding: 10px 12px; border-radius: 12px;
+      border: 1px solid var(--line); background: color-mix(in srgb, var(--ink) 3%, transparent);
+    }
+    .note .k { flex: none; width: 3px; margin-top: 0; border-radius: 3px; align-self: stretch; }
+    .note-plus { border-color: color-mix(in srgb, var(--cyan) 18%, transparent); background: linear-gradient(135deg, color-mix(in srgb, var(--cyan) 8%, transparent), transparent 72%); }
+    .note-plus .k { background: linear-gradient(180deg, var(--cyan), var(--mint)); }
+    .note-warn { border-color: color-mix(in srgb, var(--amber) 26%, transparent); background: linear-gradient(135deg, color-mix(in srgb, var(--amber) 10%, transparent), transparent 72%); }
     .note-warn .k { background: var(--amber); }
-    .note .txt b { display: block; font-family: var(--mono); font-size: 9.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin-bottom: 2px; font-weight: 500; }
+    .note .txt { min-width: 0; }
+    .note .txt b {
+      display: table; font-family: var(--mono); font-size: 9.5px; letter-spacing: .13em;
+      text-transform: uppercase; margin-bottom: 5px; font-weight: 700;
+      padding: 2px 6px; border-radius: 5px;
+    }
+    .note-plus .txt b { color: var(--cyan); background: var(--cyan-dim); }
+    .note-warn .txt b { color: var(--amber); background: var(--amber-dim); }
+    html[data-theme="light"] .note-warn .txt b { color: #8A4A05; }
+    html[data-theme="light"] .note-plus .txt b { color: #076E7E; }
     .cta {
-      display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; margin-top: 2px;
-      height: 38px; padding: 0 15px; border-radius: 999px;
-      border: 1px solid var(--line-2); background: var(--glass-2);
+      display: inline-flex; align-items: center; gap: 8px; align-self: flex-start; margin-top: auto;
+      height: 40px; padding: 0 16px; border-radius: 999px;
+      border: 1px solid color-mix(in srgb, var(--cyan) 34%, transparent);
+      background: color-mix(in srgb, var(--cyan) 8%, transparent);
       font-size: 12.5px; font-weight: 700; color: var(--ink);
       transition: border-color .25s, background .25s, transform .25s var(--ease), box-shadow .25s;
     }
     .card:hover .cta { border-color: var(--cyan); background: var(--cyan-dim); box-shadow: 0 14px 28px -20px var(--cyan); }
     .cta svg { width: 14px; height: 14px; transition: transform .25s var(--ease); }
     .card:hover .cta svg { transform: translate(2px, -2px); }
-    .card.feature .cta { margin-top: auto; }
 
     /* 정보 타일 */
     .tile {
@@ -487,8 +579,8 @@
     }
     .tile-foot a { color: var(--cyan); }
     .tile.wide {
-      grid-column: span 6; display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
-      column-gap: 36px; row-gap: 12px; align-items: start;
+      grid-column: span 4; display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+      column-gap: 30px; row-gap: 12px; align-items: start;
     }
     .tile.wide h3, .tile.wide .tile-foot { grid-column: 1 / -1; }
     .tile.wide .divider { display: none; }
@@ -534,8 +626,7 @@
       .bento { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       .card, .tile { grid-column: span 1; }
       .card.feature { grid-column: span 2; grid-template-columns: 220px minmax(0, 1fr); gap: 18px; }
-      .tile { grid-column: span 1; }
-      .tile.wide { grid-column: span 2; }
+      .tile, .tile.wide { grid-column: span 2; }
     }
     @media (max-width: 760px) {
       .shell { padding: 0 16px; }
@@ -544,10 +635,10 @@
       .hero { padding: 14px 0 12px; }
       .hero-cover { opacity: .09; }
       .hero-glow { display: none; }
-      .hero-inner { gap: 16px; }
+      .hero-inner { gap: 14px; }
       .eyebrow { display: none; }
       .hero h1 { font-size: clamp(27px, 7.4vw, 32px); letter-spacing: -0.04em; margin-bottom: 10px; }
-      .lede { font-size: 13.5px; line-height: 1.6; margin-bottom: 16px; }
+      .lede { font-size: 13.5px; line-height: 1.6; margin-bottom: 14px; }
       .stats { gap: 14px; margin-bottom: 14px; align-items: baseline; }
       .stat { flex: 0 0 auto; min-width: 0; padding: 0; border: 0; background: none; flex-direction: row; align-items: baseline; gap: 6px; }
       .stat b { font-size: 14px; }
@@ -555,34 +646,46 @@
       .hero-actions { gap: 8px; }
       .hero-actions .btn { flex: 1 1 0; }
       .btn { height: 42px; font-size: 13.5px; }
-      .profile-card { display: block; padding: 14px; border-radius: 18px; max-width: none; }
-      .avatar-row { gap: 10px; }
-      .avatar { width: 42px; height: 42px; padding: 1.5px; }
-      .avatar::after { width: 9px; height: 9px; bottom: 1px; }
-      .who h2 { font-size: 16px; }
+      .profile-card { display: block; padding: 14px; border-radius: 20px; max-width: none; }
+      .avatar-row { gap: 11px; }
+      .avatar { width: 46px; height: 46px; padding: 2px; }
+      .who h2 { font-size: 17px; }
       .who .role { font-size: 9px; }
-      .bio { margin: 10px 0 3px; font-size: 12.5px; }
+      .bio { margin: 10px 0 2px; font-size: 12.5px; }
       .disclosure { margin-bottom: 10px; font-size: 10px; }
-      .ig-btn { height: 38px; padding: 0 13px; border-radius: 11px; font-size: 12.5px; }
-      .ig-btn .arrow { width: 14px; height: 14px; }
+      .link-list { gap: 6px; }
+      .link-btn { padding: 8px 10px; border-radius: 13px; gap: 10px; }
+      .link-ico { width: 30px; height: 30px; border-radius: 9px; }
+      .link-ico svg { width: 15px; height: 15px; }
+      .link-txt { flex-direction: column; align-items: flex-start; gap: 1px; flex-wrap: nowrap; }
+      .link-txt strong { font-size: 12.5px; }
+      .link-txt small { font-size: 9.5px; margin-top: 0; }
+      .link-btn .arrow { width: 14px; height: 14px; }
       .card-foot { display: none; }
       .controls-wrap { top: 60px; padding: 8px 0 4px; }
       .controls { gap: 8px; padding: 8px; border-radius: 16px; }
       .search { flex: 1 1 100%; }
       .search input { height: 40px; padding-right: 16px; }
       .search kbd { display: none; }
-      .chips { order: 2; flex: 1 1 0; width: auto; min-width: 0; mask-image: linear-gradient(to right, #000 86%, transparent 100%); -webkit-mask-image: linear-gradient(to right, #000 86%, transparent 100%); }
-      .chip { height: 34px; padding: 0 11px; font-size: 12.5px; }
-      .sort { order: 3; margin-left: 6px; flex: none; }
-      .sort select { height: 34px; padding: 0 26px 0 10px; font-size: 10px; }
-      .bento { grid-template-columns: 1fr; gap: 12px; }
+      .chips { order: 2; flex: 1 1 0; width: auto; min-width: 0; gap: 4px; }
+      .chip { height: 34px; padding: 0 8px 0 9px; font-size: 11.5px; gap: 4px; }
+      .chip-n { font-size: 9px; padding: 1px 4px; }
+      .sort { order: 3; margin-left: 2px; flex: none; }
+      .sort select { height: 34px; padding: 0 23px 0 8px; font-size: 9.5px; }
+      .sort::after { right: 10px; }
+      .bento { grid-template-columns: 1fr; gap: 14px; }
       .card, .card.feature, .tile { grid-column: span 1; }
       .card.feature { grid-template-columns: 1fr; gap: 14px; padding: 14px; }
       .card.feature .plate { aspect-ratio: 4 / 3; height: auto; min-height: 0; }
       .card.feature .card-body > :first-child { margin-top: 0; }
       .card.feature .card-title { font-size: 19px; }
-      .card { padding: 14px; }
-      .tile.wide { grid-column: span 1; display: flex; flex-direction: column; }
+      .card .card-title { font-size: 16px; }
+      .card { padding: 14px; gap: 13px; }
+      .card.feature .price { font-size: 23px; }
+      .price { font-size: 19px; }
+      .note { font-size: 12.5px; padding: 9px 10px; }
+      .tile, .tile.wide { grid-column: span 1; }
+      .tile.wide { display: flex; flex-direction: column; }
       .tile.wide .divider { display: block; }
       .tile.wide .fine { padding-left: 0; border-left: 0; }
       .topbar-inner { height: 60px; }
@@ -594,7 +697,9 @@
     .bento.is-filtering .card { grid-column: span 1; }
     .bento.is-filtering .card.feature { display: flex; flex-direction: column; grid-column: span 1; padding: 16px; }
     .bento.is-filtering .card.feature .plate { aspect-ratio: 4 / 3; height: auto; min-height: 0; }
-    .bento.is-filtering .card.feature .card-title { font-size: 16.5px; line-height: 1.42; }
+    .bento.is-filtering .card.feature .card-title { font-size: 17px; line-height: 1.44; }
+    .bento.is-filtering .card.feature .price { font-size: 21px; }
+    .bento.is-filtering .card.feature .card-body > :first-child { margin-top: 0; }
     @media (max-width: 1080px) { .bento.is-filtering { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 760px) { .bento.is-filtering { grid-template-columns: 1fr; } }
 
@@ -613,7 +718,22 @@
   <header class="topbar">
     <div class="shell topbar-inner">
       <a class="brand" href="#top" aria-label="@xx.kx_ 홈">
-        <span class="brand-mark" aria-hidden="true">xx</span>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" focusable="false">
+            <defs>
+              <linearGradient id="bmGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#A5FFE4"/>
+                <stop offset=".55" stop-color="#56E8F5"/>
+                <stop offset="1" stop-color="#3AA6E0"/>
+              </linearGradient>
+            </defs>
+            <rect x="1" y="1" width="38" height="38" rx="12" fill="#0A0E15" stroke="rgba(255,255,255,.16)"/>
+            <g fill="none" stroke="url(#bmGrad)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M10 13 L18 27 M18 13 L10 27"/>
+              <path d="M22 13 L30 27 M30 13 L22 27" opacity=".72"/>
+            </g>
+          </svg>
+        </span>
         <span class="brand-name">@xx.kx_</span>
         <span class="brand-tag">AI · Tech Picks</span>
       </a>
@@ -656,7 +776,29 @@
 
         <aside class="profile-card" data-reveal style="--d:90ms">
           <div class="avatar-row">
-            <div class="avatar"><img src="profile.jpg" alt="@xx.kx_ 프로필" /></div>
+            <div class="avatar" aria-hidden="true">
+              <svg class="monogram" viewBox="0 0 120 120" focusable="false">
+                <defs>
+                  <linearGradient id="avGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0" stop-color="#A5FFE4"/>
+                    <stop offset=".5" stop-color="#56E8F5"/>
+                    <stop offset="1" stop-color="#3AA6E0"/>
+                  </linearGradient>
+                  <radialGradient id="avGlow" cx="50%" cy="34%" r="68%">
+                    <stop offset="0" stop-color="#56E8F5" stop-opacity=".28"/>
+                    <stop offset="1" stop-color="#0A0D13" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="120" height="120" fill="#0A0D13"/>
+                <rect width="120" height="120" fill="url(#avGlow)"/>
+                <path d="M0 60h120M60 0v120" stroke="#fff" stroke-opacity=".045" stroke-width="1"/>
+                <g fill="none" stroke="url(#avGrad)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M27 41 L55 76 M55 41 L27 76"/>
+                  <path d="M65 41 L93 76 M93 41 L65 76" opacity=".74"/>
+                </g>
+                <rect x="45" y="87" width="30" height="3.4" rx="1.7" fill="url(#avGrad)" opacity=".72"/>
+              </svg>
+            </div>
             <div class="who">
               <h2>@xx.kx_</h2>
               <p class="role">Face-less Tech Curator</p>
@@ -664,14 +806,29 @@
           </div>
           <p class="bio">일상 기록 &amp; 직접 써본 추천템 🍂</p>
           <p class="disclosure">(쿠팡 파트너스·네이버 쇼핑 커넥트 활동으로 수수료를 제공받습니다)</p>
-          <a class="ig-btn" href="https://www.instagram.com/xx.kx_/" target="_blank" rel="noopener noreferrer">
-            <span>인스타그램 DM 문의</span>
-            <svg class="arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
-          <a class="ig-btn" href="https://cshop.naver.com/lemondeal" target="_blank" rel="noopener noreferrer" style="margin-top:8px; border-color: rgba(246, 198, 23, .5); background: linear-gradient(140deg, rgba(255, 246, 208, .16) 0%, var(--glass-2) 100%);" title="네이버 크리에이터샵 · 레몬의 역대가 기록장 · 생활비 절약 최저가 모음">
-            <span>🛒 레몬의 역대가 기록장 · 최저가 모음</span>
-            <svg class="arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
-          </a>
+          <div class="link-list">
+            <a class="link-btn" href="https://www.instagram.com/xx.kx_/" target="_blank" rel="noopener noreferrer">
+              <span class="link-ico ico-ig" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg>
+              </span>
+              <span class="link-txt"><strong>인스타그램 DM 문의</strong><small>@xx.kx_</small></span>
+              <svg class="arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <a class="link-btn" href="https://www.threads.com/@xx.kx_" target="_blank" rel="noopener noreferrer">
+              <span class="link-ico ico-th" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M12.186 24h-.007c-3.581-.024-6.334-1.205-8.184-3.509C2.35 18.44 1.5 15.586 1.472 12.01v-.017c.03-3.579.879-6.43 2.525-8.482C5.845 1.205 8.6.024 12.18 0h.014c2.746.02 5.043.725 6.826 2.098 1.677 1.29 2.858 3.13 3.509 5.467l-2.04.569c-1.104-3.96-3.898-5.984-8.304-6.015-2.91.022-5.11.936-6.54 2.717C4.307 6.504 3.616 8.914 3.589 12c.027 3.086.718 5.496 2.057 7.164 1.43 1.783 3.631 2.698 6.54 2.717 2.623-.02 4.358-.631 5.8-2.045 1.647-1.613 1.618-3.593 1.09-4.798-.31-.71-.873-1.3-1.634-1.75-.192 1.352-.622 2.446-1.284 3.272-.886 1.102-2.14 1.704-3.73 1.79-1.202.065-2.361-.218-3.259-.801-1.063-.689-1.685-1.74-1.752-2.964-.065-1.19.408-2.285 1.33-3.082.88-.76 2.119-1.207 3.583-1.291a13.853 13.853 0 0 1 3.02.142c-.126-.742-.375-1.332-.75-1.757-.513-.586-1.308-.883-2.359-.89h-.029c-.844 0-1.992.232-2.721 1.32L7.734 7.847c.98-1.454 2.568-2.256 4.478-2.256h.044c3.194.02 5.097 1.975 5.287 5.388.108.046.216.094.321.142 1.49.7 2.58 1.761 3.154 3.07.797 1.82.871 4.79-1.548 7.158-1.85 1.81-4.094 2.628-7.277 2.65Zm1.003-11.69c-.242 0-.487.007-.739.021-1.836.103-2.98.946-2.916 2.143.067 1.256 1.452 1.839 2.784 1.767 1.224-.065 2.818-.543 3.086-3.71a10.5 10.5 0 0 0-2.215-.221z"/></svg>
+              </span>
+              <span class="link-txt"><strong>Threads</strong><small>@xx.kx_</small></span>
+              <svg class="arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <a class="link-btn link-shop" href="https://cshop.naver.com/lemondeal" target="_blank" rel="noopener noreferrer" title="네이버 크리에이터샵 · 레몬의 역대가 기록장 · 생활비 절약 최저가 모음">
+              <span class="link-ico ico-shop" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M5.4 8h13.2l1 12.2H4.4L5.4 8Z"/><path d="M9 10.5V7.2a3 3 0 0 1 6 0v3.3"/></svg>
+              </span>
+              <span class="link-txt"><strong>레몬의 역대가 기록장</strong><small>최저가 모음 · 네이버 크리에이터샵</small></span>
+              <svg class="arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
           <div class="card-foot">
             <span>AI · Tech · Value</span>
             <span>Seoul · KR</span>
@@ -685,17 +842,19 @@
         <div class="controls">
           <div class="search">
             <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-            <input id="searchInput" type="search" placeholder="템 이름·스펙으로 검색 (예: 25W, 타이머)" autocomplete="off" aria-label="추천템 검색" />
+            <input id="searchInput" type="search" placeholder="템 이름·스펙으로 검색 (예: ANC, 25W, Qi2.2)" autocomplete="off" aria-label="추천템 검색" />
             <button class="search-clear" id="searchClear" type="button" aria-label="검색어 지우기" hidden>✕</button>
             <kbd aria-hidden="true">⌘K</kbd>
           </div>
           <div class="chips" role="group" aria-label="카테고리 필터">
             <!-- 가격대 필터: 판매처 가격을 고정 표기하지 않는 규칙이라 제외했습니다.
-                 각 카드에 data-price="18010" 처럼 실측 가격을 넣고 아래에 밴드 칩을 추가하면 확장됩니다. -->
-            <button class="chip" type="button" data-cat="all" aria-pressed="true">전체</button>
-            <button class="chip" type="button" data-cat="tech" aria-pressed="false">테크·오디오</button>
-            <button class="chip" type="button" data-cat="home" aria-pressed="false">홈·무드</button>
-            <button class="chip" type="button" data-cat="season" aria-pressed="false">시즌·아웃도어</button>
+                 각 카드에 data-price="18010" 처럼 실측 가격을 넣고 아래에 밴드 칩을 추가하면 확장됩니다.
+                 칩 개수는 카드 data-cat 기준으로 스크립트가 자동 집계하며, 0건 카테고리 칩은 자동 숨김됩니다. -->
+            <button class="chip" type="button" data-cat="all" aria-pressed="true">전체 <span class="chip-n">03</span></button>
+            <button class="chip" type="button" data-cat="tech" aria-pressed="false">테크·오디오 <span class="chip-n">02</span></button>
+            <button class="chip" type="button" data-cat="charge" aria-pressed="false">테크·충전 <span class="chip-n">01</span></button>
+            <button class="chip" type="button" data-cat="home" aria-pressed="false" hidden>홈·무드 <span class="chip-n">00</span></button>
+            <button class="chip" type="button" data-cat="season" aria-pressed="false" hidden>시즌·아웃도어 <span class="chip-n">00</span></button>
           </div>
           <div class="sort">
             <label class="sr-only" for="sortSelect">정렬</label>
@@ -746,7 +905,7 @@
           <a class="card" href="https://link.coupang.com/re/AFFSDP?lptag=AF4256096&amp;pageKey=9552800967&amp;itemId=28503360381&amp;subid=xxkx" target="_blank" rel="noopener noreferrer sponsored"
              data-item data-cat="tech" data-order="2" data-price="37900"
              data-name="브리츠 블루투스 ANC 노이즈 캔슬링 헤드폰 (BT10ANC · 아이보리)"
-             data-search="브리츠 블루투스 ANC 노이즈 캔슬링 헤드폰 BT10ANC 아이보리 무선 헤드폰 노캔 멀티포인트 테크 오디오" data-reveal>
+             data-search="브리츠 블루투스 ANC 노이즈 캔슬링 헤드폰 BT10ANC 아이보리 무선 헤드폰 노캔 멀티포인트 테크 오디오" data-reveal style="--d:80ms">
             <div class="plate">
               <div class="plate-badge"><span class="pill pill-new">New</span><span class="pill pill-cat">테크 · 오디오</span></div>
               <img class="plate-fg" src="item-4.jpg" alt="브리츠 블루투스 ANC 노이즈 캔슬링 헤드폰 (BT10ANC · 아이보리)" />
@@ -767,9 +926,9 @@
 
           <!-- EP.04 · 무선충전기 -->
           <a class="card" href="https://link.coupang.com/a/jp3PG4XcvQ" target="_blank" rel="noopener noreferrer sponsored"
-             data-item data-cat="tech" data-order="4"
+             data-item data-cat="charge" data-order="4"
              data-name="신지모루 25W Qi2.2 쿨링 3in1 맥세이프 무선충전기"
-             data-search="신지모루 25W Qi2.2 쿨링 3in1 맥세이프 무선충전기 무선 충전기 맥세이프 충전 아이폰 워치 버즈 테크 충전" data-reveal style="--d:80ms">
+             data-search="신지모루 25W Qi2.2 쿨링 3in1 맥세이프 무선충전기 무선 충전기 맥세이프 충전 아이폰 워치 버즈 테크 충전" data-reveal style="--d:160ms">
             <div class="plate cover">
               <div class="plate-badge"><span class="pill pill-cat">테크 · 충전</span></div>
               <img class="plate-fg" src="item-1.jpg" alt="신지모루 25W Qi2.2 쿨링 3in1 맥세이프 무선충전기" />
@@ -851,7 +1010,7 @@
         toggle.setAttribute("aria-pressed", light ? "true" : "false");
         toggle.setAttribute("aria-label", light ? "다크 모드로 전환" : "라이트 모드로 전환");
         if (label) label.textContent = light ? "Light" : "Dark";
-        if (meta) meta.setAttribute("content", light ? "#EDF0F5" : "#0B0D12");
+        if (meta) meta.setAttribute("content", light ? "#EDF0F5" : "#07090E");
       }
       paintTheme();
 
@@ -881,6 +1040,28 @@
         return (s || "").toLowerCase().replace(/\s+/g, " ").trim();
       }
 
+      /* 신규 규격·핵심 스펙 태그 강조 (ANC · BT 6.0 · Qi2.2 · 25W 등) */
+      var KEY_SPEC = /(ANC|Qi2(?:\.\d)?|BT\s*6\.0|블루투스\s*6\.0|MagSafe|맥세이프|노이즈\s*캔슬링|\d{2,3}W)/i;
+      Array.prototype.forEach.call(document.querySelectorAll(".specs li"), function (li) {
+        if (KEY_SPEC.test(li.textContent)) li.classList.add("key");
+      });
+
+      /* 카테고리 칩 자동 집계 + 0건 카테고리 칩 자동 숨김 (매일 자동 배포 카드 대응) */
+      function pad2(n) { return (n < 10 ? "0" : "") + n; }
+      function updateCategoryChips() {
+        chips.forEach(function (chip) {
+          var cat = chip.getAttribute("data-cat");
+          var n = cat === "all" ? cards.length : cards.filter(function (c) {
+            return c.getAttribute("data-cat") === cat;
+          }).length;
+          var badge = chip.querySelector(".chip-n");
+          if (badge) badge.textContent = pad2(n);
+          chip.setAttribute("data-count", String(n));
+          chip.hidden = cat !== "all" && n === 0;
+          if (cat !== "all" && n === 0 && state.cat === cat) state.cat = "all";
+        });
+      }
+
       function render() {
         var q = normalize(state.q);
         var visible = 0;
@@ -892,6 +1073,10 @@
           var show = okCat && okQ;
           card.hidden = !show;
           if (show) visible += 1;
+        });
+
+        chips.forEach(function (c) {
+          c.setAttribute("aria-pressed", c.getAttribute("data-cat") === state.cat ? "true" : "false");
         });
 
         var filtering = q !== "" || state.cat !== "all";
@@ -939,9 +1124,6 @@
       chips.forEach(function (chip) {
         chip.addEventListener("click", function () {
           state.cat = chip.getAttribute("data-cat");
-          chips.forEach(function (c) {
-            c.setAttribute("aria-pressed", c === chip ? "true" : "false");
-          });
           render();
         });
       });
@@ -958,9 +1140,6 @@
         input.value = "";
         sortSel.value = "curated";
         syncSearchUI();
-        chips.forEach(function (c) {
-          c.setAttribute("aria-pressed", c.getAttribute("data-cat") === "all" ? "true" : "false");
-        });
         render();
       }
       resetBtn.addEventListener("click", reset);
@@ -997,6 +1176,7 @@
         targets.forEach(function (el) { io.observe(el); });
       }
 
+      updateCategoryChips();
       render();
     })();
   </script>
